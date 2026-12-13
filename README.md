@@ -1,5 +1,7 @@
 # AccessScan
 
+**Live demo:** https://accessscan-theta.vercel.app
+
 AccessScan is a free, automated accessibility checker for the **EU Accessibility Act (EAA)** and **WCAG 2.x**. It is a **local-first** tool: `node server.js` serves a self-contained web UI and JSON API bound to `localhost`. A public hosted instance is also maintained — a static frontend on Vercel proxies `/api/*` to a Render-hosted backend.
 
 > **Honest disclaimer:** automated scans detect roughly **30–57%** of WCAG issues (per Deque's research). A clean scan is **not** a compliance guarantee, and EAA enforcement is live in the EU. Use AccessScan as a fast first pass; obtain a manual audit for real assurance.
